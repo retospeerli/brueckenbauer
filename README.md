@@ -1,8 +1,4 @@
-# Brückenbauer
-Alle drei Dateien (index.html, style.css, game.js) ins GitHub-Pages-Verzeichnis kopieren. Keine Installation, keine externen Bibliotheken. Lokal kann index.html direkt geöffnet werden.
+# Brückenbauer City 3D
+Statisches GitHub-Pages-Projekt. index.html, style.css und game.js gemeinsam veröffentlichen. Three.js 0.160.1 wird über jsDelivr geladen (Internet und WebGL erforderlich). Keine Werbung, kein Tracking im eigenen Code. Maus/Touch: Material wählen, zwischen Rasterpunkten ziehen. Grün: Testfahrt. Kamera-Button schaltet drei Perspektiven um. Hand: zurück zum Bau. Menü: Level, freies Bauen, Wiederherstellen.
 
-Bedienung: Material auswählen, zwischen Rasterpunkten ziehen. Orange Punkte sind Fundamente. Fahrbahn muss durchgehend von links nach rechts verlaufen. Testfahrt startet die dynamische Feder-Masse-Simulation. Baumodus setzt Verformungen zurück. Fortschritt pro Level wird lokal gespeichert.
-
-Version 1: eigenständige 2D-Canvas-Umsetzung mit räumlich gestalteter Landschaft; keine echte 3D-Engine. Vereinfachte Spielphysik, nicht für statische Bauwerksnachweise. Die Originalvorlage konnte nicht interaktiv geprüft werden. Kein Anspruch auf Funktionsgleichheit.
-
-Version 1.1: Budgets und Materialparameter korrigiert; freier Baumodus. Alle fünf Level mit Fachwerk-Referenzbrücken im numerischen Simulationstest bestanden. Kein interaktiver Browsertest.
+Die Grafik ist eigenständig prozedural modelliert. Die Physik verwendet ein ebenes, linearisiertes Fachwerkmodell mit Zugseilen und vereinfachter Knickgrenze; Fallanimation ist keine vollständige Starrkörpersimulation. Fünf Level wurden mit Fahrbahn allein und einem Stahlfachwerk bei Fahrzeugpositionen im Abstand von 0.25 Rastereinheiten numerisch geprüft. Fahrbahn allein scheitert in allen Fällen; Referenzfachwerke bestehen innerhalb der Budgets. JavaScript-Syntax geprüft. WebGL-Browsertest nicht möglich, da CDN-Netzzugriff im Testsystem fehlt. Keine verifizierte 1:1-Kopie des Originals.
